@@ -44,7 +44,7 @@ lm(formula, data)
 predict(object, newdata)
 ```
 
-- `formula`: model relationship. `Y ~ X` means predict response `Y) from predictor `X`.
+- `formula`: model relationship. `Y ~ X` means predict response `Y` from predictor `X`.
 - `data`: data frame containing the formula variables.
 - `object`: fitted model returned by `lm()`.
 - `newdata`: data frame containing predictor columns for the rows to predict.
