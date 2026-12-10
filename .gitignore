@@ -1,0 +1,7 @@
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj.user
+program9_example.db
+program2_csv_export.csv
+.DS_Store
